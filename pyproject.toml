@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aco-coverage"
+version = "0.1.0"
+description = "ACO-based grid coverage with baselines and visualization"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "pandas",
+  "typer>=0.9"
+]
+
+[project.scripts]
+aco = "aco_coverage.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]

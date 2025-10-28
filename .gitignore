@@ -1,0 +1,35 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual env / build
+.venv/
+venv/
+.env/
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results / reports (giữ source gọn; nếu muốn public kết quả, bỏ comment các dòng dưới)
+results/results.csv
+results/report/
+results/viz/
+
+# Jupyter (nếu có dùng)
+.ipynb_checkpoints/
+
+# Local data outputs
+*.png
+*.pdf
